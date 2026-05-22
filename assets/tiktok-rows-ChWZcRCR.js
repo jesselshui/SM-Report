@@ -1,0 +1,1 @@
+var e=/^total of [\d,]+ results?$/i,t={tt_campaign:`Campaign name`,tt_adgroup:`Ad group name`,tt_ads:`Ad name`};function n(t){return e.test(String(t??``).trim())}function r(e,r){let i=t[r];if(!i)return!0;let a=String(e[i]??``).trim();return a!==``&&!n(a)}export{n,r as t};

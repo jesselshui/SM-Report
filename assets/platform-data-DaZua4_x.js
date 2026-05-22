@@ -1,0 +1,1 @@
+import{n as e}from"./chunk-DseTPa7n.js";import{c as t,l as n,r,t as i,u as a}from"./constants-iUwP0Jb4.js";var o=e({resolveMetaTable:()=>c,resolveTikTokTable:()=>s});function s(e){return e.includes(`tt_campaign`)?a:e.includes(`tt_adgroup`)?t:e.includes(`tt_ads`)?n:null}function c(e){return e.includes(`meta_campaign`)?r:e.includes(`meta_ads`)?i:null}export{c as n,s as r,o as t};
